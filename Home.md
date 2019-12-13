@@ -47,7 +47,13 @@ i
 ESC :wq!
 service network restart
 ***************************************
+scp xxx@20.20.175.254:/d:/linux/linux.sh /usr/etc/linux.sh
+ftp> get d:/linux/linux.sh linux.sh
 ***************************************
+将windows20.20.175.252下d:盘文件夹0gyz挂载到linux
+mkdir /usr/0gyz
+mount -t cifs -o username=xxxxxx,password=xxxx //20.20.175.252/0gyz /usr/0gyz
 ***************************************
+
 ***************************************
 ***************************************
