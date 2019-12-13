@@ -37,7 +37,15 @@ cd /export/home/mediation
 installmed.sh $adaptation_layer_name
 
 ***************************************
+linux同步时间：ntpdate -u 20.20.2.6
 ***************************************
+linux添加路由：
+cd /etc/sysconfig/network/
+vi routes
+i
+20.20.0.0 20.20.160.1 255.255.0.0
+ESC :wq!
+service network restart
 ***************************************
 ***************************************
 ***************************************
