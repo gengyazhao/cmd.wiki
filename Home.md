@@ -54,6 +54,8 @@ ftp> get d:/linux/linux.sh linux.sh
 mkdir /usr/0gyz
 mount -t cifs -o username=xxxxxx,password=xxxx //20.20.175.252/0gyz /usr/0gyz
 ***************************************
-
+安装Python第三方离线包
+D:\python\openpyxl-3.0.2\openpyxl-3.0.2>python setup.py install
+解压下载的安装包，进入包含setup.py文件的目录，在cmd中执行命令：python setup.py install
 ***************************************
 ***************************************
